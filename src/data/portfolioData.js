@@ -1,0 +1,335 @@
+export const PROFILE = {
+  firstName: 'sinchana',
+  FirstName: 'Sinchana',
+  fullName: 'Sinchana S',
+  roleLines: ['UI/UX &', 'AI Developer'],
+  greeting: "Hi, I'm Sinchana",
+  quoteLead: 'Designing interfaces where',
+  quoteHighlightOne: 'human clarity',
+  quoteMid: 'meets',
+  quoteHighlightTwo: 'measurable intelligence.',
+  email: 'sinchanas4u@gmail.com',
+  location: 'Bengaluru, Karnataka',
+  github: 'https://github.com/sinchanas4u-a11y',
+  linkedin: 'https://linkedin.com/in/sinchana-s-reva',
+  resumeUrl: './resume.html',
+  batch: '2023 – 2027',
+};
+
+export const DOOR_COUNTERS = [
+  { id: 'cgpa', target: 7.8, decimals: 1, prefix: '', suffix: '/10', label: 'B.Tech ISE CGPA' },
+  { id: 'acc', target: 95, decimals: 0, prefix: '~', suffix: '%', label: 'FitLens ±2–3 cm' },
+  { id: 'projects', target: 3, decimals: 0, prefix: '0', suffix: '', label: 'AI & CV systems' },
+  { id: 'hack', target: 30, decimals: 0, prefix: 'Top ', suffix: '', label: 'Hack/Sprint rank' },
+];
+
+export const ABOUT_FACTS = [
+  { label: 'Based in', value: 'Bengaluru, Karnataka' },
+  { label: 'Studying', value: 'B.Tech ISE · REVA Univ.' },
+  { label: 'Batch', value: '2023 – 2027' },
+  { label: 'CGPA', value: '7.8 / 10' },
+  { label: 'Certified', value: 'Infosys Java Dev' },
+  { label: 'Focus', value: 'UI/UX, CV & Applied AI' },
+];
+
+export const WORK_FILMS = [
+  {
+    id: '01',
+    kind: 'FitLens · Segmentation',
+    title: 'YOLOv8n-seg Silhouette Extraction',
+    line: 'High-confidence bounding crop (conf >= 0.50, >40% frame height) resized to 512x512 RGB.',
+    src: './media/work-01.mp4',
+    mobileSrc: './media/work-01-m.mp4',
+    poster: './media/work-01.webp',
+  },
+  {
+    id: '02',
+    kind: 'FitLens · Pose & Face',
+    title: 'MediaPipe 33-Landmark Engine',
+    line: 'Tracks 17 active joints above 0.60 visibility with >=160 deg arm and Face Mesh identity gates.',
+    src: './media/work-02.mp4',
+    mobileSrc: './media/work-02-m.mp4',
+    poster: './media/work-02.webp',
+  },
+  {
+    id: '03',
+    kind: 'FitLens · Interaction Design',
+    title: 'Manual Landmark Marking Canvas',
+    line: 'Interactive front/side HTML Canvas measurement tool with zoom controls and point-to-point calipers.',
+    src: './media/work-03.mp4',
+    mobileSrc: './media/work-03-m.mp4',
+    poster: './media/work-03.webp',
+  },
+  {
+    id: '04',
+    kind: 'FitLens · Engineering Rigour',
+    title: 'Full-Height Calibration & Test Suite',
+    line: 'Eliminated a 1.264x pixel-span skew; verified across 24/24 invariance and 12/12 accuracy checks.',
+    src: './media/work-04.mp4',
+    mobileSrc: './media/work-04-m.mp4',
+    poster: './media/work-04.webp',
+  },
+  {
+    id: '05',
+    kind: 'NLP Keyword Engine',
+    title: 'RAKE, TF-IDF & KeyBERT Benchmark',
+    line: 'Compares co-occurrence phrase scoring (6.0), smart_split() TF-IDF (0.220), and KeyBERT (0.91).',
+    src: './media/work-05.mp4',
+    mobileSrc: './media/work-05-m.mp4',
+    poster: './media/work-05.webp',
+  },
+  {
+    id: '06',
+    kind: 'NLP Information Retrieval',
+    title: '384-D Semantic Embedding Flow',
+    line: 'Multi-stage document ingestion through SentenceTransformers all-MiniLM-L6-v2 cosine ranking.',
+    src: './media/work-06.mp4',
+    mobileSrc: './media/work-06-m.mp4',
+    poster: './media/work-06.webp',
+  },
+  {
+    id: '07',
+    kind: 'Medical Diagnosis · KNN',
+    title: 'Clinical Cohort & Feature Pipeline',
+    line: '768 patient records, 8 diagnostic attributes, StandardScaler normalization, and 80/20 split.',
+    src: './media/work-07.mp4',
+    mobileSrc: './media/work-07-m.mp4',
+    poster: './media/work-07.webp',
+  },
+  {
+    id: '08',
+    kind: 'Medical Diagnosis · Evaluation',
+    title: 'Confusion Matrix & ROC Curves',
+    line: 'Achieved ~78% validation accuracy, 0.76 precision, 0.73 recall, and 0.74 F1-score.',
+    src: './media/work-08.mp4',
+    mobileSrc: './media/work-08-m.mp4',
+    poster: './media/work-08.webp',
+  },
+];
+
+export const CORE_PROJECTS = [
+  {
+    id: 'fitlens',
+    tabLabel: 'FitLens AI',
+    kind: 'Computer Vision · UI/UX System',
+    title: 'FitLens',
+    hook: 'Camera-only body measurement for apparel sizing.',
+    url: 'fitlens.app / live-pipeline',
+    github: 'https://github.com/sinchanas4u-a11y/Fit-Lens',
+    stack: ['React 18', 'Vite', 'HTML Canvas', 'Flask', 'YOLOv8n-seg', 'MediaPipe', 'OpenCV', 'PyTorch'],
+    beats: [
+      {
+        label: 'The problem',
+        text: 'Online apparel returns frequently exceed 30%, manual tape measurement lacks repeatability, and 3D body scanners cost $10,000–$150,000 while earlier camera baselines struggled with body width accuracy.',
+      },
+      {
+        label: 'What I built',
+        text: 'Built a 3-tier React 18 + Flask system combining YOLOv8n-seg masking, MediaPipe 33-landmark extraction (17 active joints), face verification, red/yellow/green pose guidance, and manual Canvas marking.',
+      },
+      {
+        label: 'The result',
+        text: 'Fixed a 1.264x calibration skew by scaling full standing height over nose-to-ankle spans, passing 24/24 invariance & 12/12 accuracy checks (~95% within ±2–3 cm) with a paper & patent draft.',
+      },
+    ],
+  },
+  {
+    id: 'nlp',
+    tabLabel: 'NLP Extractor',
+    kind: 'Natural Language Processing · IR',
+    title: 'NLP Keywords',
+    hook: 'Benchmarking lexical statistics against transformer semantics.',
+    url: 'nlp-workbench.local / extract',
+    github: 'https://github.com/sinchanas4u-a11y/NLP',
+    stack: ['Python', 'KeyBERT', 'SentenceTransformers', 'all-MiniLM-L6-v2', 'Scikit-learn', 'TF-IDF', 'RAKE'],
+    beats: [
+      {
+        label: 'The problem',
+        text: 'Manual document tagging bottlenecks literature triage, while single-method extractors miss either multi-word noun phrases or deeper semantic relevance across mixed text.',
+      },
+      {
+        label: 'What I built',
+        text: 'Engineered a three-stage comparative pipeline pairing RAKE co-occurrence scoring (Method 2), TF-IDF via custom smart_split() across 6 strategies, and KeyBERT 384-d embeddings.',
+      },
+      {
+        label: 'The result',
+        text: 'Quantified ranking separation across paradigms: KeyBERT scored 0.91 / 0.88 / 0.85 cosine similarity vs RAKE 6.0 / 2.0 phrase scores and TF-IDF 0.220 term weights.',
+      },
+    ],
+  },
+  {
+    id: 'knn',
+    tabLabel: 'Medical KNN',
+    kind: 'Applied Machine Learning · HealthTech',
+    title: 'Medical KNN',
+    hook: 'Interpretable distance-based clinical risk screening.',
+    url: 'clinical-knn.local / triage',
+    github: 'https://github.com/sinchanas4u-a11y/medical-diagnosis',
+    stack: ['Python', 'Scikit-learn', 'NumPy', 'Pandas', 'Matplotlib', 'StandardScaler', 'Euclidean KNN'],
+    beats: [
+      {
+        label: 'The problem',
+        text: 'Early metabolic risk triage requires transparent, distance-auditable predictions over routine numeric indicators rather than opaque classifiers on uneven records.',
+      },
+      {
+        label: 'What I built',
+        text: 'Constructed an 8-feature clinical preprocessing flow (glucose, BMI, insulin, blood pressure, age, pedigree, pregnancies, skin thickness) with StandardScaler, 80/20 split, and K-tuning.',
+      },
+      {
+        label: 'The result',
+        text: 'Achieved ~78% accuracy, 0.76 precision, 0.73 recall, and 0.74 F1-score across 768 patient records, backed by confusion matrix and ROC curve diagnostics.',
+      },
+    ],
+  },
+];
+
+export const SKILLS = [
+  // Black balls (AI / CV / ML)
+  { name: 'YOLOv8n-seg', tone: 'black', group: 'AI & Computer Vision' },
+  { name: 'MediaPipe', tone: 'black', group: 'AI & Computer Vision' },
+  { name: 'OpenCV', tone: 'black', group: 'AI & Computer Vision' },
+  { name: 'PyTorch', tone: 'black', group: 'AI & Computer Vision' },
+  { name: 'KeyBERT', tone: 'black', group: 'AI & Computer Vision' },
+  { name: 'TF-IDF', tone: 'black', group: 'AI & Computer Vision' },
+  { name: 'RAKE NLP', tone: 'black', group: 'AI & Computer Vision' },
+  { name: 'Scikit-learn', tone: 'black', group: 'AI & Computer Vision' },
+  { name: 'KNN ML', tone: 'black', group: 'AI & Computer Vision' },
+
+  // Blazer-blue balls (UI/UX & Frontend)
+  { name: 'HTML5 / CSS', tone: 'blue', group: 'UI/UX & Interactive Frontend' },
+  { name: 'UI/UX', tone: 'blue', group: 'UI/UX & Interactive Frontend' },
+  { name: 'React 18', tone: 'blue', group: 'UI/UX & Interactive Frontend' },
+  { name: 'Vite', tone: 'blue', group: 'UI/UX & Interactive Frontend' },
+  { name: 'HTML Canvas', tone: 'blue', group: 'UI/UX & Interactive Frontend' },
+  { name: 'Plotly', tone: 'blue', group: 'UI/UX & Interactive Frontend' },
+  { name: 'GSAP', tone: 'blue', group: 'UI/UX & Interactive Frontend' },
+  { name: 'React Native', tone: 'blue', group: 'UI/UX & Interactive Frontend' },
+
+  // White hairline balls (Core Engineering & Backend)
+  { name: 'Python', tone: 'white', group: 'Core Engineering & Data' },
+  { name: 'Java', tone: 'white', group: 'Core Engineering & Data' },
+  { name: 'Flask REST', tone: 'white', group: 'Core Engineering & Data' },
+  { name: 'SQL', tone: 'white', group: 'Core Engineering & Data' },
+  { name: 'MongoDB', tone: 'white', group: 'Core Engineering & Data' },
+  { name: 'Socket.IO', tone: 'white', group: 'Core Engineering & Data' },
+  { name: 'Git / GitHub', tone: 'white', group: 'Core Engineering & Data' },
+  { name: 'DBMS & OOP', tone: 'white', group: 'Core Engineering & Data' },
+];
+
+export const JOURNEY_MILESTONES = [
+  {
+    year: 2021,
+    angle: -150,
+    period: '2021 · FOUNDATION',
+    title: 'High School (SSLC)',
+    place: 'Poorna Prajna High School, Bengaluru · 87.2%',
+    line: 'Built strong mathematical and logical reasoning habits from early academic honours.',
+  },
+  {
+    year: 2023,
+    angle: -90,
+    period: '2023 · PRE-UNIVERSITY',
+    title: 'PCMB Senior Secondary',
+    place: 'Reva PU College, Bengaluru · 87.5%',
+    line: 'Focused on quantitative physics, calculus, and structured problem solving before B.Tech.',
+  },
+  {
+    year: 2024,
+    angle: -30,
+    period: '2023 – 2027 · B.TECH ISE',
+    title: 'Information Science Engineering',
+    place: 'REVA University, Bengaluru · CGPA 7.8 / 10',
+    line: 'Core coursework in Data Structures, Algorithms, OOP, Operating Systems, and DBMS.',
+  },
+  {
+    year: 2025,
+    angle: 35,
+    period: 'SEP – DEC 2025 · APPLIED AI',
+    title: 'FitLens & Medical KNN',
+    place: 'Computer Vision & Clinical ML · Team of 4',
+    line: 'Built camera anthropometry with YOLOv8n-seg/MediaPipe and a 768-patient KNN pipeline.',
+  },
+  {
+    year: 2026,
+    angle: 105,
+    period: '2026 · RESEARCH & HACKATHON',
+    title: 'NLP Engine, Hack/Sprint & Java',
+    place: 'Top 30 Dev/Track · Infosys ICT Academy',
+    line: 'Completed 3-stage KeyBERT/TF-IDF study, Top 30 hackathon finish, and Java certification.',
+  },
+  {
+    year: 2027,
+    angle: 165,
+    period: "2027 · WHAT'S NEXT",
+    title: 'UI/UX & AI Engineering Roles',
+    place: 'Bengaluru · Onsite Product Teams',
+    line: 'Bringing interactive frontend interfaces, motion craft, and applied ML rigor to product teams.',
+  },
+];
+
+export const ACHIEVEMENTS = [
+  {
+    id: '01',
+    target: 95,
+    decimals: 0,
+    prefix: '~',
+    suffix: '%',
+    caption: 'FitLens Measurement Agreement',
+    sub: 'WITHIN ±2–3 CM ACROSS ~200 TEST IMAGES · SEP 2025–PRESENT',
+  },
+  {
+    id: '02',
+    target: 24,
+    decimals: 0,
+    prefix: '',
+    suffix: '/24',
+    caption: 'Invariance Test Suite Passed',
+    sub: 'COORDINATE TRACES + 12/12 ACCURACY CHECKS AFTER 1.264x FIX',
+  },
+  {
+    id: '03',
+    target: 0.91,
+    decimals: 2,
+    prefix: '',
+    suffix: '',
+    caption: 'Peak KeyBERT Cosine Score',
+    sub: 'ALL-MINILM-L6-V2 EMBEDDINGS VS 0.220 TF-IDF & 6.0 RAKE',
+  },
+  {
+    id: '04',
+    target: 768,
+    decimals: 0,
+    prefix: '',
+    suffix: '',
+    caption: 'Clinical Records Evaluated',
+    sub: '8 FEATURES · ~78% KNN ACCURACY · 0.74 F1-SCORE · DEC 2025',
+  },
+  {
+    id: '05',
+    target: 30,
+    decimals: 0,
+    prefix: 'Top ',
+    suffix: '',
+    caption: 'Hack/Sprint Hackathon Finish',
+    sub: 'DEV/TRACK FINALIST STANDING · REVA UNIVERSITY · 2026',
+  },
+  {
+    id: '06',
+    target: 7.8,
+    decimals: 1,
+    prefix: '',
+    suffix: '/10',
+    caption: 'B.Tech ISE Standing CGPA',
+    sub: 'REVA UNIVERSITY 2023–2027 · 87.5% PU · 87.2% SSLC',
+  },
+];
+
+export const CREDENTIALS_REGISTER = [
+  { no: '01', name: 'Java Software Developer', issuer: 'Infosys Foundation ICT Academy · Oct 2026' },
+  { no: '02', name: 'Introduction to Python', issuer: 'Core Python Certification' },
+  { no: '03', name: 'Hack/Sprint — Top 30 Finalist', issuer: 'REVA University · Dev/Track · 2026' },
+  { no: '04', name: 'FitLens Paper & Patent Draft', issuer: 'Camera-Only Body Measurement' },
+  { no: '05', name: 'NLP Keyword Extraction Study', issuer: 'RAKE / TF-IDF / KeyBERT · Apr 2026' },
+  { no: '06', name: 'Medical Diagnosis Using KNN', issuer: 'Clinical ML Report · Dec 2025' },
+  { no: '07', name: 'B.Tech ISE (CGPA 7.8 / 10)', issuer: 'REVA University · 2023–2027' },
+  { no: '08', name: 'Pre-University PCMB (87.5%)', issuer: 'Reva PU College · 2023' },
+];

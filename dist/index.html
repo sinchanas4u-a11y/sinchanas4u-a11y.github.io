@@ -1,0 +1,935 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sinchana S — UI/UX &amp; AI Developer</title>
+  <meta name="description" content="Scroll-driven portfolio of Sinchana S, B.Tech Information Science undergraduate in Bengaluru building UI/UX systems, computer vision (FitLens), NLP engines, and applied machine learning.">
+  <meta name="theme-color" content="#05070d">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Sinchana S — UI/UX &amp; AI Developer">
+  <meta property="og:description" content="FitLens computer vision, NLP keyword extraction, medical KNN diagnostics, interactive UI/UX prototypes, and engineering craft.">
+  <meta property="og:image" content="./og-image.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Sinchana S — UI/UX &amp; AI Developer">
+  <meta name="twitter:description" content="Portfolio of Sinchana S — UI/UX &amp; AI Developer based in Bengaluru.">
+  <meta name="twitter:image" content="./og-image.jpg">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='10' fill='%2305070d'/%3E%3Ctext x='9' y='28' font-family='Georgia,serif' font-size='24' fill='%23ffffff'%3Es%3C/text%3E%3Ccircle cx='30' cy='25' r='3.5' fill='%23c8ff00'/%3E%3C/svg%3E">
+  <link rel="preload" as="image" href="./media/portrait.webp" fetchpriority="high">
+  <script type="module" crossorigin src="./assets/index-BlUW5MTK.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-ZZZC0l5a.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="topbar" id="topbar">
+    <a class="topbar-wordmark" href="#hero" data-nav-target="#hero" aria-label="Sinchana S — Back to top">
+      <span>sinchana</span><span class="brand-dot" aria-hidden="true"></span>
+    </a>
+
+    <nav class="topbar-nav" aria-label="Primary">
+      <a href="#about-anchor" data-nav-target="#about-anchor">About</a>
+      <a href="#work" data-nav-target="#work">Work</a>
+      <a href="#projects" data-nav-target="#projects">Projects</a>
+      <a href="#skills" data-nav-target="#skills">Skills</a>
+      <a href="#journey" data-nav-target="#journey">Journey</a>
+      <a href="#contact" data-nav-target="#contact">Contact</a>
+    </nav>
+
+    <a class="topbar-resume" href="./resume.html" target="_blank" rel="noopener">
+      <span>Resume</span><span aria-hidden="true">&#8599;</span>
+    </a>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+    <!-- 1. HERO (100vh, black) -->
+    <section id="hero" class="section section--hero" data-bg-theme="dark">
+      <div class="hero-stage">
+        <canvas id="hero-ring-canvas" class="hero-ring-canvas" aria-hidden="true"></canvas>
+        <div class="hero-shade" aria-hidden="true"></div>
+
+        <img
+          src="./media/portrait.webp"
+          srcset="./media/portrait-mobile.webp 660w, ./media/portrait.webp 1100w"
+          sizes="(max-width: 767px) 82vw, 46vw"
+          alt="Sinchana S in dark blazer and pale blue shirt"
+          class="hero-portrait"
+          width="1100"
+          height="1189"
+          fetchpriority="high"
+        >
+
+        <div class="hero-left">
+          <p class="hero-greeting mono">Hi, I'm Sinchana</p>
+          <h1 class="hero-title serif">
+            <span class="line-mask"><span class="line-inner">UI/UX &amp;</span></span>
+            <span class="line-mask"><span class="line-inner">AI <em>Developer</em></span></span>
+          </h1>
+          <a class="pill-cta" href="#work" data-nav-target="#work">
+            <span class="pill-cta__text serif">See my work</span>
+            <span class="pill-cta__icon" aria-hidden="true">&#8595;</span>
+          </a>
+        </div>
+
+        <div class="hero-right">
+          <blockquote class="hero-quote serif">
+            Designing interfaces where <strong class="hero-quote__hi">human clarity</strong>
+            meets <strong class="hero-quote__hi">measurable intelligence.</strong>
+          </blockquote>
+          <p class="hero-signature script" aria-label="Sinchana S signature">Sinchana S</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. WHY ME, THE DOOR & ABOUT INSIDE (pinned ~5 screens) -->
+    <section id="why-door" class="section section--why" data-bg-theme="blue">
+      <div class="curve-cap curve-cap--blue" aria-hidden="true">
+        <svg viewBox="0 0 1440 240" preserveAspectRatio="none">
+          <path d="M0,240 Q720,0 1440,240 L1440,240 L0,240 Z" />
+        </svg>
+      </div>
+
+      <div id="about-anchor" class="about-scroll-anchor" aria-hidden="true"></div>
+
+      <div class="why-pin">
+        <div class="why-bg-grid" aria-hidden="true">
+          <span></span><span></span><span></span><span></span>
+        </div>
+        <div class="why-watermark serif" aria-hidden="true">WHY</div>
+
+        <!-- 4 Real Metric Counters Around Arch -->
+        <div class="door-counters" id="door-counters">
+          <div class="door-counter door-counter--tl" data-counter-idx="0">
+            <svg class="counter-line" viewBox="0 0 120 40" aria-hidden="true">
+              <path d="M4,20 L92,20 L116,36" />
+              <circle cx="116" cy="36" r="2.5" />
+            </svg>
+            <div class="door-counter__num serif" data-target="7.8" data-decimals="1" data-prefix="" data-suffix="/10">0.0/10</div>
+            <div class="door-counter__label mono">B.Tech ISE CGPA</div>
+          </div>
+
+          <div class="door-counter door-counter--tr" data-counter-idx="1">
+            <svg class="counter-line" viewBox="0 0 120 40" aria-hidden="true">
+              <path d="M116,20 L28,20 L4,36" />
+              <circle cx="4" cy="36" r="2.5" />
+            </svg>
+            <div class="door-counter__num serif" data-target="95" data-decimals="0" data-prefix="~" data-suffix="%">~0%</div>
+            <div class="door-counter__label mono">FitLens &plusmn;2&ndash;3 cm</div>
+          </div>
+
+          <div class="door-counter door-counter--bl" data-counter-idx="2">
+            <svg class="counter-line" viewBox="0 0 120 40" aria-hidden="true">
+              <path d="M4,20 L92,20 L116,4" />
+              <circle cx="116" cy="4" r="2.5" />
+            </svg>
+            <div class="door-counter__num serif" data-target="3" data-decimals="0" data-prefix="0" data-suffix="">00</div>
+            <div class="door-counter__label mono">AI &amp; CV systems</div>
+          </div>
+
+          <div class="door-counter door-counter--br" data-counter-idx="3">
+            <svg class="counter-line" viewBox="0 0 120 40" aria-hidden="true">
+              <path d="M116,20 L28,20 L4,4" />
+              <circle cx="4" cy="4" r="2.5" />
+            </svg>
+            <div class="door-counter__num serif" data-target="30" data-decimals="0" data-prefix="Top " data-suffix="">Top 0</div>
+            <div class="door-counter__label mono">Hack/Sprint rank</div>
+          </div>
+        </div>
+
+        <!-- Morphing Portal / Rounded Arch -->
+        <div class="portal-shell" id="portal-shell">
+          <!-- ABOUT CHAMBER revealed inside the opened doorway -->
+          <div class="about-chamber" id="about">
+            <div class="about-inner">
+              <div class="about-visual">
+                <div class="about-arch-frame">
+                  <img
+                    src="./media/portrait.webp"
+                    srcset="./media/portrait-mobile.webp 660w, ./media/portrait.webp 1100w"
+                    sizes="(max-width: 767px) 70vw, 32vw"
+                    alt="Sinchana S framed in an architectural arch"
+                    loading="lazy"
+                    width="1100"
+                    height="1189"
+                  >
+                </div>
+                <p class="about-caption mono">SINCHANA S &middot; BENGALURU &middot; B.TECH ISE</p>
+              </div>
+
+              <div class="about-copy">
+                <div class="section-label section-label--light">
+                  <span class="label-dot" aria-hidden="true"></span>
+                  <span>About me</span>
+                  <span class="label-line" aria-hidden="true"></span>
+                </div>
+
+                <h2 class="about-statement serif">
+                  Designing calm interfaces <em class="blue-italic">for complex AI systems.</em>
+                </h2>
+
+                <p class="about-bio">
+                  Information Science undergraduate at REVA University (2023&ndash;2027) combining React 18, HTML Canvas, and CSS UI craft with verified computer vision, NLP ranking pipelines, and machine learning diagnostics.
+                </p>
+
+                <dl class="about-facts">
+                  <div class="fact-item"><dt class="mono">Based in</dt><dd>Bengaluru, Karnataka</dd></div>
+                  <div class="fact-item"><dt class="mono">Studying</dt><dd>B.Tech ISE &middot; REVA Univ.</dd></div>
+                  <div class="fact-item"><dt class="mono">Batch</dt><dd>2023 &ndash; 2027</dd></div>
+                  <div class="fact-item"><dt class="mono">CGPA</dt><dd>7.8 / 10</dd></div>
+                  <div class="fact-item"><dt class="mono">Certified</dt><dd>Infosys Java Developer</dd></div>
+                  <div class="fact-item"><dt class="mono">Focus</dt><dd>UI/UX, CV &amp; Applied AI</dd></div>
+                </dl>
+              </div>
+            </div>
+          </div>
+
+          <!-- 3D Swinging Door Leaves -->
+          <div class="door-leaves" id="door-leaves">
+            <div class="door-leaf door-leaf--left"></div>
+            <div class="door-leaf door-leaf--right"></div>
+          </div>
+
+          <!-- Closed Arch Content -->
+          <div class="door-front" id="door-front">
+            <div class="section-label section-label--on-blue">
+              <span class="label-dot" aria-hidden="true"></span>
+              <span>Why me</span>
+              <span class="label-line" aria-hidden="true"></span>
+            </div>
+            <h2 class="door-title serif">Code that earns <em>real results</em></h2>
+            <p class="door-copy">Combining human-centered visual hierarchy with measurable computer vision calibration and NLP evaluation.</p>
+            <p class="door-signature script" aria-hidden="true">Sinchana S</p>
+            <p class="door-hint mono">Scroll to open the door</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. WORK, THE STUDIO (black, pinned) -->
+    <section id="work" class="section section--work" data-bg-theme="dark">
+      <div class="curve-cap curve-cap--black" aria-hidden="true">
+        <svg viewBox="0 0 1440 240" preserveAspectRatio="none">
+          <path d="M0,240 Q720,0 1440,240 L1440,240 L0,240 Z" />
+        </svg>
+      </div>
+
+      <div class="work-pin">
+        <div class="studio-glow" aria-hidden="true"></div>
+        <div class="studio-floor" aria-hidden="true"></div>
+
+        <div class="work-header">
+          <div class="section-label">
+            <span class="label-dot" aria-hidden="true"></span>
+            <span>Selected work</span>
+            <span class="label-line" aria-hidden="true"></span>
+          </div>
+          <div class="work-header__right">
+            <span class="mono work-screening">Now screening</span>
+            <div class="work-counter serif" id="work-counter" aria-live="polite">01 / 08</div>
+          </div>
+        </div>
+
+        <div class="work-reel-viewport" id="work-reel-viewport">
+          <div class="work-reel-track" id="work-reel-track"></div>
+        </div>
+
+        <div class="work-footer">
+          <div class="work-meta">
+            <p class="work-meta__kind mono" id="work-kind">FitLens &middot; Segmentation</p>
+            <h2 class="work-meta__title serif" id="work-title">YOLOv8n-seg Silhouette Extraction</h2>
+            <p class="work-meta__line" id="work-line">High-confidence bounding crop (conf &gt;= 0.50, &gt;40% frame height) resized to 512x512 RGB.</p>
+          </div>
+          <button type="button" class="pill-cta pill-cta--subtle" id="work-fullscreen-btn">
+            <span class="pill-cta__text mono">Watch full screen</span>
+            <span class="pill-cta__icon pill-cta__icon--blue" aria-hidden="true">&#8599;</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. CORE PROJECTS (black, scrollable full case studies + interactive demos) -->
+    <section id="projects" class="section section--projects" data-bg-theme="dark">
+      <div class="curve-cap curve-cap--black" aria-hidden="true">
+        <svg viewBox="0 0 1440 240" preserveAspectRatio="none">
+          <path d="M0,240 Q720,0 1440,240 L1440,240 L0,240 Z" />
+        </svg>
+      </div>
+
+      <div class="projects-wrap">
+        <div class="projects-head">
+          <div>
+            <div class="section-label">
+              <span class="label-dot" aria-hidden="true"></span>
+              <span>Core projects &middot; Full Case Studies</span>
+              <span class="label-line" aria-hidden="true"></span>
+            </div>
+            <h2 class="projects-section-title serif gradient-text">Architecture, Proof &amp; Interactive Prototypes</h2>
+          </div>
+
+          <nav class="projects-jump" aria-label="Jump to project">
+            <a class="jump-pill mono" href="#proj-fitlens" data-project-jump="#proj-fitlens">01 &middot; FitLens</a>
+            <a class="jump-pill mono" href="#proj-nlp" data-project-jump="#proj-nlp">02 &middot; NLP Keywords</a>
+            <a class="jump-pill mono" href="#proj-knn" data-project-jump="#proj-knn">03 &middot; Medical KNN</a>
+          </nav>
+        </div>
+
+        <!-- =======================================================
+             PROJECT 01: FITLENS
+             ======================================================= -->
+        <article id="proj-fitlens" class="case-block">
+          <header class="case-block__head">
+            <div>
+              <p class="case-kicker mono">01 / 03 &middot; Computer Vision &amp; UI/UX System &middot; Sep 2025 &ndash; Present</p>
+              <h3 class="case-title serif gradient-text">FitLens &mdash; AI-Based Accurate Body Measurement Using Photograph</h3>
+              <p class="case-hook serif">&ldquo;Camera-only body measurement for apparel sizing.&rdquo;</p>
+              <p class="case-summary">
+                A three-tier camera measurement system taking ordinary 2D photos or a live webcam/phone feed plus user height to compute linear body dimensions&mdash;eliminating depth sensors, $10K&ndash;$150K 3D scanners, and error-prone tape measures. Built by a 4-member team with an accompanying research paper and patent draft.
+              </p>
+            </div>
+            <a class="pill-cta pill-cta--github" href="https://github.com/sinchanas4u-a11y/Fit-Lens" target="_blank" rel="noopener">
+              <span class="pill-cta__text">GitHub: Fit-Lens</span>
+              <span class="pill-cta__icon pill-cta__icon--blue-circle" aria-hidden="true">&#8599;</span>
+            </a>
+          </header>
+
+          <!-- Problem & Market Benchmarks -->
+          <div class="benchmark-grid" aria-label="Problem and market comparison">
+            <div class="bench-card">
+              <span class="bench-val serif">&gt;30%</span>
+              <h4>Online Apparel Returns</h4>
+              <p>Driven largely by poor fit confidence and inconsistent brand size charts.</p>
+            </div>
+            <div class="bench-card">
+              <span class="bench-val serif">Manual Error</span>
+              <h4>Tape Measuring Friction</h4>
+              <p>Varies with person holding the tape, posture shifts, and needs a second person.</p>
+            </div>
+            <div class="bench-card">
+              <span class="bench-val serif">$10k&ndash;$150k</span>
+              <h4>3D Body Scanners</h4>
+              <p>Reach ~1&ndash;2 cm accuracy but require expensive dedicated hardware.</p>
+            </div>
+            <div class="bench-card">
+              <span class="bench-val serif">&plusmn;2&ndash;3 cm</span>
+              <h4>FitLens Error Range</h4>
+              <p>~95% agreement within &plusmn;2&ndash;3 cm of tape measurements across ~200 test images.</p>
+            </div>
+          </div>
+
+          <!-- 3-Tier Architecture & 6-Stage Pipeline -->
+          <div class="sub-panel">
+            <div class="sub-panel__head">
+              <div>
+                <h4 class="sub-panel__title serif">Three-Tier Architecture &amp; 6-Stage Pipeline</h4>
+                <p class="sub-panel__sub">React 18 + Vite + HTML Canvas + Plotly &rarr; Flask REST (+ Socket.IO, MongoDB JWT) &rarr; YOLOv8n-seg &rarr; MediaPipe 33 Landmarks + Face Mesh &rarr; Calibration &rarr; Measurement.</p>
+              </div>
+              <span class="mono chip">On-Device Privacy &middot; Patent Draft</span>
+            </div>
+
+            <div class="arch-flow" role="group" aria-label="FitLens architecture layers">
+              <button type="button" class="arch-node is-active" data-arch="frontend">
+                <span class="mono arch-step">01</span>
+                <strong>React 18 / Native</strong>
+                <span class="arch-sub">Vite &middot; Canvas &middot; Plotly</span>
+              </button>
+              <span class="arch-arrow" aria-hidden="true">&rarr;</span>
+              <button type="button" class="arch-node" data-arch="backend">
+                <span class="mono arch-step">02</span>
+                <strong>Flask REST API</strong>
+                <span class="arch-sub">Socket.IO &middot; MongoDB JWT</span>
+              </button>
+              <span class="arch-arrow" aria-hidden="true">&rarr;</span>
+              <button type="button" class="arch-node" data-arch="detection">
+                <span class="mono arch-step">03</span>
+                <strong>YOLOv8n-seg</strong>
+                <span class="arch-sub">Box &amp; Person Mask</span>
+              </button>
+              <span class="arch-arrow" aria-hidden="true">&rarr;</span>
+              <button type="button" class="arch-node" data-arch="pose">
+                <span class="mono arch-step">04</span>
+                <strong>MediaPipe Pose &amp; Face</strong>
+                <span class="arch-sub">33 Joints &middot; Face Mesh</span>
+              </button>
+              <span class="arch-arrow" aria-hidden="true">&rarr;</span>
+              <button type="button" class="arch-node" data-arch="calibration">
+                <span class="mono arch-step">05</span>
+                <strong>Calibration</strong>
+                <span class="arch-sub">Full-Height Scaling</span>
+              </button>
+              <span class="arch-arrow" aria-hidden="true">&rarr;</span>
+              <button type="button" class="arch-node" data-arch="measurement">
+                <span class="mono arch-step">06</span>
+                <strong>Measurement</strong>
+                <span class="arch-sub">Front &amp; Side Auto-Capture</span>
+              </button>
+            </div>
+
+            <div class="arch-detail" id="arch-detail-bar" aria-live="polite">
+              <strong>Frontend Layer &mdash; React 18, Vite, HTML Canvas, Plotly (+ React Native mobile client):</strong> Upload or live webcam/phone feed, Socket.IO real-time skeleton guidance overlay, manual canvas marking, and Plotly sizing readouts.
+            </div>
+          </div>
+
+          <!-- ORIGINAL FITLENS SCREENSHOTS: YOLOv8n-seg + MediaPipe 33 Landmarks (Front & Side) -->
+          <div class="sub-panel">
+            <div class="sub-panel__head">
+              <div>
+                <h4 class="sub-panel__title serif">YOLOv8n-seg Silhouettes &amp; MediaPipe 33-Landmark Captures</h4>
+                <p class="sub-panel__sub" id="cv-frame-caption">Original FitLens runs showing binary YOLOv8n-seg segmentation masks paired with MediaPipe 33-landmark overlays across Front and Side captures (166.0 cm reference subject).</p>
+              </div>
+              <div class="stage-filter-bar" role="group" aria-label="Filter CV pipeline emphasis">
+                <button type="button" class="stage-pill is-active" data-cv-stage="all">All Stages</button>
+                <button type="button" class="stage-pill" data-cv-stage="yolo">YOLOv8n-seg Mask</button>
+                <button type="button" class="stage-pill" data-cv-stage="crop">512&times;512 +10% Pad</button>
+                <button type="button" class="stage-pill" data-cv-stage="mediapipe">17 / 33 Landmarks</button>
+              </div>
+            </div>
+
+            <div class="cv-gallery" id="cv-gallery" data-cv-focus="all">
+              <figure class="shot-card shot-card--yolo">
+                <div class="shot-frame shot-frame--dark">
+                  <img src="./screenshots/fitlens-yolo-mask-front.png" alt="Original FitLens YOLOv8n-seg binary silhouette mask in front A-pose" loading="lazy" width="872" height="1358">
+                </div>
+                <figcaption><strong>YOLOv8n-seg Mask (Front):</strong> High-confidence person mask (conf &ge; 0.50, bbox &ge; 40% height).</figcaption>
+              </figure>
+
+              <figure class="shot-card shot-card--yolo">
+                <div class="shot-frame shot-frame--dark">
+                  <img src="./screenshots/fitlens-yolo-mask-side.png" alt="Original FitLens YOLOv8n-seg binary silhouette mask in side profile" loading="lazy" width="960" height="1344">
+                </div>
+                <figcaption><strong>YOLOv8n-seg Mask (Side):</strong> Binary side-profile silhouette removing background variance.</figcaption>
+              </figure>
+
+              <figure class="shot-card shot-card--mp">
+                <div class="shot-frame">
+                  <img src="./screenshots/fitlens-mediapipe-front.jpg" alt="Original FitLens MediaPipe 33-landmark front overlay reading full_height 166.0 cm, arm 53.7 cm, leg 89.2 cm, torso 51.5 cm" loading="lazy" width="1082" height="1466">
+                </div>
+                <figcaption><strong>MediaPipe 33 Landmarks (Front):</strong> Readout <code>full_height: 166.0 cm</code>, <code>arm: 53.7 cm</code>, <code>leg: 89.2 cm</code>, <code>torso: 51.5 cm</code>.</figcaption>
+              </figure>
+
+              <figure class="shot-card shot-card--mp">
+                <div class="shot-frame">
+                  <img src="./screenshots/fitlens-mediapipe-side.jpg" alt="Original FitLens MediaPipe 33-landmark side profile overlay reading leg 85.6 cm, torso 60.7 cm, chest and waist depth 16.9 cm" loading="lazy" width="1090" height="1460">
+                </div>
+                <figcaption><strong>MediaPipe 33 Landmarks (Side):</strong> Readout <code>leg: 85.6 cm</code>, <code>torso: 60.7 cm</code>, <code>chest/waist_depth: 16.9 cm</code>.</figcaption>
+              </figure>
+            </div>
+          </div>
+
+          <!-- WORKING MANUAL MARKING CANVAS + ORIGINAL MANUAL UI SCREENSHOTS -->
+          <div class="sub-panel">
+            <div class="sub-panel__head">
+              <div>
+                <h4 class="sub-panel__title serif">Interactive Manual Marking Canvas &amp; Production UI Reference</h4>
+                <p class="sub-panel__sub">Click any two points directly on the HTML5 canvas below (or choose a measurement preset) and scale with standing height via the paper calibration equation.</p>
+              </div>
+              <span class="mono chip">Live HTML5 Canvas Tool</span>
+            </div>
+
+            <div class="manual-split">
+              <div class="canvas-stage">
+                <div class="canvas-toolbar">
+                  <span class="mono chip">Manual Landmark Mode</span>
+                  <button type="button" class="mini-btn mono" id="canvas-clear-btn">Clear Lines</button>
+                </div>
+                <canvas id="manual-measure-canvas" width="360" height="340" aria-label="Interactive manual body measurement drawing canvas. Click two points to measure."></canvas>
+                <p class="canvas-hint">Click any 2 points on the silhouette or choose a preset on the right.</p>
+              </div>
+
+              <div class="manual-controls">
+                <div class="slider-row">
+                  <label for="user-height-slider" class="mono">Reference User Height: <strong id="user-height-val">168 cm</strong></label>
+                  <input type="range" id="user-height-slider" min="145" max="200" value="168">
+                </div>
+
+                <div class="preset-row" role="group" aria-label="Measurement presets">
+                  <button type="button" class="mini-btn mono preset-measure-btn" data-preset="shoulder">Shoulder Width</button>
+                  <button type="button" class="mini-btn mono preset-measure-btn" data-preset="arm">Arm Length</button>
+                  <button type="button" class="mini-btn mono preset-measure-btn" data-preset="torso">Torso Length</button>
+                  <button type="button" class="mini-btn mono preset-measure-btn" data-preset="hip">Hip Width</button>
+                  <button type="button" class="mini-btn mono preset-measure-btn" data-preset="leg">Leg Length</button>
+                </div>
+
+                <div class="formula-box">
+                  <span class="mono formula-label">Paper Calibration Formula</span>
+                  <code class="formula-math">d_real = (d_pixel &times; h_user) / (h_pixel &times; f_norm)</code>
+                  <div class="live-calc-readout" id="manual-calc-readout">
+                    Active Line: <strong>Shoulder Width</strong>
+                  </div>
+                </div>
+
+                <div class="pipeline-summary">
+                  <span class="mono">Visibility Gate &amp; Smoothing</span>
+                  <p>Landmarks below <code>0.60</code> visibility receive zero weight; elbow extension &lt;<code>160&deg;</code> is discarded; Face Mesh verifies subject continuity (&ge;<code>0.60</code>).</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Original Attached Manual Marking Screenshots Side-by-Side -->
+            <div class="manual-ref-grid">
+              <figure class="shot-card">
+                <div class="shot-frame shot-frame--landscape">
+                  <img src="./screenshots/fitlens-manual-front.jpg" alt="Original FitLens Manual Landmark Marking Front View UI showing Zoom In/Out/Reset toolbar, Shoulder Width 246 px, and Leg Length 481 px" loading="lazy" width="1774" height="1498">
+                </div>
+                <figcaption><strong>Manual Landmark Marking &mdash; Front View (Original UI):</strong> Interactive zoom toolbar, category selectors, and live vectors (<code>Shoulder Width: 246 px</code>, <code>Leg Length: 481 px</code>).</figcaption>
+              </figure>
+
+              <figure class="shot-card">
+                <div class="shot-frame shot-frame--landscape">
+                  <img src="./screenshots/fitlens-manual-side.jpg" alt="Original FitLens Manual Landmark Marking Side View UI showing Zoom controls, Shoulder Width 95 px, and Leg Length 470 px" loading="lazy" width="1618" height="1464">
+                </div>
+                <figcaption><strong>Manual Landmark Marking &mdash; Side View (Original UI):</strong> Lateral landmark marking UI (<code>Shoulder Width: 95 px</code>, <code>Leg Length: 470 px</code>) with measurement list &amp; Reset/Complete actions.</figcaption>
+              </figure>
+            </div>
+          </div>
+
+          <!-- Pose Guidance Simulator + 1.264x Calibration Bug Discovery -->
+          <div class="sub-panel">
+            <div class="dual-validation-grid">
+              <div class="guidance-sim-box">
+                <h4 class="sub-panel__title serif">Pose Guidance States (Red / Yellow / Green)</h4>
+                <p class="sub-panel__sub">Simulates how FitLens turns CV thresholds into red, yellow, and green coaching prompts and automatically captures Front and Side images once valid posture is maintained.</p>
+
+                <div class="pose-sim-split">
+                  <div class="pose-viewport" id="fitlens-pose-viewport" data-pose-state="green">
+                    <div class="pose-viewport__top">
+                      <span class="mono chip">Live Feed &middot; 30 FPS</span>
+                      <span class="mono chip">Front + Side</span>
+                    </div>
+
+                    <svg viewBox="0 0 280 340" class="pose-svg" role="img" aria-labelledby="pose-svg-title">
+                      <title id="pose-svg-title">FitLens skeleton pose guidance overlay simulation</title>
+                      <g class="vf-guides" stroke="var(--pose-accent)" stroke-opacity="0.16" stroke-dasharray="4 4">
+                        <line x1="140" y1="15" x2="140" y2="325"/>
+                        <line x1="40" y1="88" x2="240" y2="88"/>
+                        <line x1="40" y1="168" x2="240" y2="168"/>
+                      </g>
+                      <rect id="pose-bbox" x="58" y="22" width="164" height="296" rx="10" fill="none" stroke="var(--pose-accent)" stroke-width="2" stroke-dasharray="7 5"/>
+                      <!-- Visible human silhouette tinted by active guidance state -->
+                      <path
+                        class="body-silhouette"
+                        d="M140 36c13 0 22 10 22 22s-9 22-22 22-22-10-22-22 9-22 22-22zm-40 56c12-6 68-6 80 0l28 74-18 8-20-52-5 72 20 108-22 4-18-92h-10l-18 92-22-4 20-108-5-72-20 52-18-8 28-74z"
+                        fill="var(--pose-accent)"
+                        fill-opacity="0.18"
+                        stroke="var(--pose-accent)"
+                        stroke-opacity="0.55"
+                        stroke-width="1.2"
+                      />
+                      <!-- Dynamic Pose Skeleton -->
+                      <g id="pose-skeleton" stroke="var(--pose-accent)" stroke-width="3" stroke-linecap="round" fill="none">
+                        <line x1="140" y1="58" x2="140" y2="92"/>
+                        <line id="shoulder-bar" x1="104" y1="96" x2="176" y2="96"/>
+                        <line id="left-arm-u" x1="104" y1="96" x2="84" y2="142"/>
+                        <line id="left-arm-l" x1="84" y1="142" x2="72" y2="188"/>
+                        <line id="right-arm-u" x1="176" y1="96" x2="196" y2="142"/>
+                        <line id="right-arm-l" x1="196" y1="142" x2="208" y2="188"/>
+                        <line x1="104" y1="96" x2="116" y2="174"/>
+                        <line x1="176" y1="96" x2="164" y2="174"/>
+                        <line x1="116" y1="174" x2="164" y2="174"/>
+                        <line x1="116" y1="174" x2="110" y2="246"/>
+                        <line x1="110" y1="246" x2="106" y2="306"/>
+                        <line x1="164" y1="174" x2="170" y2="246"/>
+                        <line x1="170" y1="246" x2="174" y2="306"/>
+                      </g>
+                      <!-- Active Landmarks -->
+                      <g fill="var(--pose-accent)">
+                        <circle cx="140" cy="54" r="4.5"/>
+                        <circle id="kp-l-shoulder" cx="104" cy="96" r="4.5"/>
+                        <circle id="kp-r-shoulder" cx="176" cy="96" r="4.5"/>
+                        <circle id="kp-l-elbow" cx="84" cy="142" r="4.5"/>
+                        <circle id="kp-l-wrist" cx="72" cy="188" r="4.5"/>
+                        <circle id="kp-r-elbow" cx="196" cy="142" r="4.5"/>
+                        <circle id="kp-r-wrist" cx="208" cy="188" r="4.5"/>
+                        <circle cx="116" cy="174" r="4.5"/>
+                        <circle cx="164" cy="174" r="4.5"/>
+                        <circle cx="110" cy="246" r="4.5"/>
+                        <circle cx="170" cy="246" r="4.5"/>
+                        <circle cx="106" cy="306" r="4.5"/>
+                        <circle cx="174" cy="306" r="4.5"/>
+                      </g>
+                    </svg>
+
+                    <div class="view-sequence" id="view-sequence" aria-label="Front and side capture sequence">
+                      <span class="view-chip is-done mono" id="chip-front">Front &#10003;</span>
+                      <span class="view-chip is-done mono" id="chip-side">Side &#10003; Auto</span>
+                    </div>
+                  </div>
+
+                  <div class="pose-sim-controls">
+                    <div class="state-btn-row" role="group" aria-label="Simulate pose guidance state">
+                      <button type="button" class="mini-btn state-sim-btn" data-pose="red">&#10005; Red &middot; Move closer</button>
+                      <button type="button" class="mini-btn state-sim-btn" data-pose="yellow">! Yellow &middot; Stand straight</button>
+                      <button type="button" class="mini-btn state-sim-btn is-active" data-pose="green">&#10003; Green &middot; Auto-Capture</button>
+                    </div>
+                    <div class="pose-status-banner" id="pose-status-banner" data-pose-state="green">
+                      <strong>&#10003; Green &middot; Valid Posture &middot; Auto-capturing Front &amp; Side</strong>
+                      <span id="pose-tele-summary">YOLOv8n-seg 0.94 (&ge;0.50) &middot; Bbox 78% (&ge;40%) &middot; Elbow 172&deg; (&ge;160&deg;) &middot; Face 0.91</span>
+                    </div>
+                    <dl class="pose-tele-grid">
+                      <div class="tele-box"><dt class="mono">YOLOv8n Conf</dt><dd id="tele-yolo">0.94 (&ge; 0.50)</dd></div>
+                      <div class="tele-box"><dt class="mono">Box Height</dt><dd id="tele-boxh">78% (&ge; 40%)</dd></div>
+                      <div class="tele-box"><dt class="mono">Elbow Angle</dt><dd id="tele-elbow">172&deg; (&ge; 160&deg;)</dd></div>
+                      <div class="tele-box"><dt class="mono">Face Mesh</dt><dd id="tele-face">0.91 (&ge; 0.60)</dd></div>
+                    </dl>
+                  </div>
+                </div>
+              </div>
+
+              <div class="bug-validation-box">
+                <div class="sub-panel__head" style="margin-bottom:0.65rem;">
+                  <h4 class="sub-panel__title serif">Validation &amp; 1.264&times; Fix</h4>
+                  <div class="state-btn-row" role="group" aria-label="Calibration comparison">
+                    <button type="button" class="mini-btn calib-toggle-btn is-active" data-calib="fixed">Fixed Scale</button>
+                    <button type="button" class="mini-btn calib-toggle-btn" data-calib="buggy">Pre-Fix 1.264&times;</button>
+                  </div>
+                </div>
+                <p class="sub-panel__sub" id="calib-status-note">Full standing height calibration: 24/24 invariance &amp; 12/12 accuracy tests passed (~95% within &plusmn;2&ndash;3 cm on 200 images); checked BodyM &amp; XXX-real-200 datasets.</p>
+                <ul class="measure-bars" id="fitlens-measure-bars">
+                  <li data-base="41.2"><div class="bar-label"><span>Shoulder Width</span><strong class="bar-val">41.2 cm</strong></div><div class="bar-track"><div class="bar-fill" style="width:62%"></div></div></li>
+                  <li data-base="58.4"><div class="bar-label"><span>Arm Length</span><strong class="bar-val">58.4 cm</strong></div><div class="bar-track"><div class="bar-fill" style="width:74%"></div></div></li>
+                  <li data-base="51.0"><div class="bar-label"><span>Torso Length</span><strong class="bar-val">51.0 cm</strong></div><div class="bar-track"><div class="bar-fill" style="width:68%"></div></div></li>
+                  <li data-base="35.6"><div class="bar-label"><span>Hip Width</span><strong class="bar-val">35.6 cm</strong></div><div class="bar-track"><div class="bar-fill" style="width:54%"></div></div></li>
+                  <li data-base="96.5"><div class="bar-label"><span>Leg Length</span><strong class="bar-val">96.5 cm</strong></div><div class="bar-track"><div class="bar-fill" style="width:90%"></div></div></li>
+                </ul>
+                <ul class="rigour-notes">
+                  <li><strong>Root-Cause Bug Fix:</strong> Replaced nose-to-ankle pixel span with full standing height calibration (1.264&times; ratio removed).</li>
+                  <li><strong>3-Mode Validation:</strong> Paired photo vs tape, public dataset audit (BodyM missing IDs, XXX-real-200 gated), and physical reference object tests.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- =======================================================
+             PROJECT 02: NLP KEYWORD EXTRACTION TOOL
+             ======================================================= -->
+        <article id="proj-nlp" class="case-block">
+          <header class="case-block__head">
+            <div>
+              <p class="case-kicker mono">02 / 03 &middot; Natural Language Processing &amp; IR &middot; Sep 2025 / Apr 2026</p>
+              <h3 class="case-title serif gradient-text">NLP Keyword Extraction Tool &mdash; Comparative Algorithm Explorer</h3>
+              <p class="case-hook serif">&ldquo;Comparing statistical keyword scoring against transformer semantics.&rdquo;</p>
+              <p class="case-summary">
+                A transparent NLP workbench pairing <strong>RAKE</strong> (Method 2 co-occurrence excluding self, peak phrase score 6.0 vs 2.0), <strong>TF-IDF</strong> (with a 6-strategy <code>smart_split()</code> pipeline solving single-doc <code>IDF = 0</code> collapse, peak 0.220), and <strong>KeyBERT</strong> (<code>all-MiniLM-L6-v2</code> 384-d cosine similarity: 0.91, 0.88, 0.85).
+              </p>
+            </div>
+            <a class="pill-cta pill-cta--github" href="https://github.com/sinchanas4u-a11y/NLP" target="_blank" rel="noopener">
+              <span class="pill-cta__text">GitHub: NLP</span>
+              <span class="pill-cta__icon pill-cta__icon--blue-circle" aria-hidden="true">&#8599;</span>
+            </a>
+          </header>
+
+          <div class="sub-panel">
+            <div class="nlp-controls">
+              <div class="nlp-field nlp-field--full">
+                <div class="nlp-label-row">
+                  <label for="nlp-custom-input" class="mono">Enter or Paste Any Text (Live Keyword Extraction)</label>
+                  <span class="mono chip" id="nlp-doc-stats">11 words &middot; 1 clause</span>
+                </div>
+                <textarea id="nlp-custom-input" rows="3" placeholder="Type or paste any paragraph, technical abstract, resume summary, or product copy here...">Deep learning models are used for disease prediction and drug discovery</textarea>
+              </div>
+
+              <div class="nlp-toolbar-row">
+                <div class="nlp-preset-pick">
+                  <label for="nlp-sample-select" class="mono">Sample Preset</label>
+                  <select id="nlp-sample-select">
+                    <option value="custom" disabled>Custom user text active</option>
+                    <option value="rake_example" selected>Report Example (RAKE / KeyBERT)</option>
+                    <option value="tfidf_example">Report Example (TF-IDF Smart Split)</option>
+                    <option value="fintech_example">FinTech KYC &amp; Fraud Clause</option>
+                  </select>
+                </div>
+
+                <div class="nlp-btn-group">
+                  <button type="button" id="nlp-clear-btn" class="mini-btn mono">Clear</button>
+                  <button type="button" id="nlp-run-btn" class="mini-btn mini-btn--solid mono">Extract Keywords</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="nlp-live-strip" id="nlp-live-strip" aria-live="polite"></div>
+
+            <div class="nlp-split">
+              <div class="nlp-tabs-col">
+                <div class="stage-filter-bar" role="tablist" aria-label="NLP extraction comparison views">
+                  <button type="button" role="tab" class="stage-pill is-active" id="nlp-tab-rake" aria-selected="true" data-nlp-tab="rake">RAKE (Method 2)</button>
+                  <button type="button" role="tab" class="stage-pill" id="nlp-tab-tfidf" aria-selected="false" data-nlp-tab="tfidf">TF-IDF + Smart Split</button>
+                  <button type="button" role="tab" class="stage-pill" id="nlp-tab-keybert" aria-selected="false" data-nlp-tab="keybert">KeyBERT Semantic</button>
+                  <button type="button" role="tab" class="stage-pill" id="nlp-tab-compare" aria-selected="false" data-nlp-tab="compare">Comparison Matrix</button>
+                </div>
+                <div id="nlp-output-panel" class="nlp-output-box"></div>
+              </div>
+
+              <figure class="shot-card">
+                <div class="shot-frame shot-frame--landscape">
+                  <img src="./media/work-05.webp" alt="Benchmark comparison visual showing RAKE Method 2, TF-IDF smart_split(), and KeyBERT all-MiniLM-L6-v2 scores" loading="lazy" width="960" height="540">
+                </div>
+                <figcaption><strong>Report Benchmark Comparison:</strong> Side-by-side extraction fidelity across RAKE co-occurrence, 6-strategy <code>smart_split()</code> TF-IDF, and 384-d KeyBERT embeddings.</figcaption>
+              </figure>
+            </div>
+          </div>
+        </article>
+
+        <!-- =======================================================
+             PROJECT 03: MEDICAL DIAGNOSIS USING KNN
+             ======================================================= -->
+        <article id="proj-knn" class="case-block">
+          <header class="case-block__head">
+            <div>
+              <p class="case-kicker mono">03 / 03 &middot; Applied Machine Learning &middot; HealthTech &middot; Dec 2025</p>
+              <h3 class="case-title serif gradient-text">Medical Diagnosis Using KNN &mdash; Clinical Risk Classifier</h3>
+              <p class="case-hook serif">&ldquo;Interpretable distance-based clinical screening.&rdquo;</p>
+              <p class="case-summary">
+                Binary diagnostic model (<code>0 = Healthy</code>, <code>1 = At Risk</code>) trained on <strong>768 patient records across 8 clinical features</strong> (glucose, BMI, insulin, blood pressure, skin thickness, diabetes pedigree function, pregnancies, age) using an <strong>80/20 split</strong>, missing-value imputation, <code>StandardScaler</code>/<code>MinMaxScaler</code>, Euclidean distance KNN (<code>k = 3, 5, 7</code>), and <code>joblib</code> API serialization.
+              </p>
+            </div>
+            <a class="pill-cta pill-cta--github" href="https://github.com/sinchanas4u-a11y/medical-diagnosis" target="_blank" rel="noopener">
+              <span class="pill-cta__text">GitHub: medical-diagnosis</span>
+              <span class="pill-cta__icon pill-cta__icon--blue-circle" aria-hidden="true">&#8599;</span>
+            </a>
+          </header>
+
+          <div class="sub-panel">
+            <div class="knn-split">
+              <div class="knn-left">
+                <div class="kpi-4-grid">
+                  <div class="bench-card"><span class="bench-val serif">~78%</span><h4>Accuracy</h4></div>
+                  <div class="bench-card"><span class="bench-val serif">0.76</span><h4>Precision</h4></div>
+                  <div class="bench-card"><span class="bench-val serif">0.73</span><h4>Recall</h4></div>
+                  <div class="bench-card"><span class="bench-val serif">0.74</span><h4>F1-Score</h4></div>
+                </div>
+
+                <div class="knn-sim-box">
+                  <div class="sub-panel__head" style="margin-bottom:0.65rem;">
+                    <h4 class="sub-panel__title serif">Interactive Neighbor Triage Preview</h4>
+                    <span class="mono chip">Illustrative UI Logic</span>
+                  </div>
+                  <div class="slider-grid">
+                    <div class="slider-row"><label for="knn-glucose" class="mono">Glucose: <strong id="knn-glucose-val">138</strong> mg/dL</label><input type="range" id="knn-glucose" min="70" max="200" value="138"></div>
+                    <div class="slider-row"><label for="knn-bmi" class="mono">BMI: <strong id="knn-bmi-val">31.5</strong> kg/m&sup2;</label><input type="range" id="knn-bmi" min="18" max="48" step="0.5" value="31.5"></div>
+                    <div class="slider-row"><label for="knn-age" class="mono">Age: <strong id="knn-age-val">36</strong> yrs</label><input type="range" id="knn-age" min="21" max="75" value="36"></div>
+                    <div class="slider-row"><label for="knn-bp" class="mono">Blood Pressure: <strong id="knn-bp-val">76</strong> mmHg</label><input type="range" id="knn-bp" min="50" max="110" value="76"></div>
+                  </div>
+                  <div class="state-btn-row" role="group" aria-label="Select K neighbors">
+                    <button type="button" class="mini-btn mono k-btn" data-k="3">k = 3</button>
+                    <button type="button" class="mini-btn mono k-btn is-active" data-k="5">k = 5</button>
+                    <button type="button" class="mini-btn mono k-btn" data-k="7">k = 7</button>
+                  </div>
+                  <div class="pose-status-banner" id="knn-result-box" aria-live="polite">
+                    <strong id="knn-verdict-pill">At Risk (1) &middot; 4 of 5 nearest records</strong>
+                    <span id="knn-explain-text">Glucose 138 mg/dL and BMI 31.5 align closely with elevated scaled Euclidean cohort neighbors.</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="knn-right">
+                <figure class="shot-card">
+                  <div class="shot-frame shot-frame--light-paper">
+                    <img src="./screenshots/knn-flowchart.png" alt="Original Medical Diagnosis using KNN system flowchart showing data loading, imputation, scaling, 80/20 split, KNN classification, and ROC evaluation" loading="lazy" width="1024" height="768">
+                  </div>
+                  <figcaption><strong>Original System Flowchart (Report):</strong> End-to-end preprocessing, imputation, scaling, Euclidean KNN training, and confusion matrix / ROC evaluation.</figcaption>
+                </figure>
+
+                <figure class="shot-card">
+                  <div class="shot-frame shot-frame--landscape">
+                    <img src="./media/work-08.webp" alt="Confusion matrix and ROC curve diagnostic visualization for Medical KNN" loading="lazy" width="960" height="540">
+                  </div>
+                  <figcaption><strong>Evaluation Diagnostics:</strong> Validated 80/20 test confusion matrix and ROC sensitivity curve across tuned <code>K</code>.</figcaption>
+                </figure>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 5. SKILLS (white, pinned) -->
+    <section id="skills" class="section section--skills" data-bg-theme="light">
+      <div class="curve-cap curve-cap--white" aria-hidden="true">
+        <svg viewBox="0 0 1440 240" preserveAspectRatio="none">
+          <path d="M0,240 Q720,0 1440,240 L1440,240 L0,240 Z" />
+        </svg>
+      </div>
+
+      <div class="skills-pin">
+        <div class="skills-top">
+          <div class="skills-heading-wrap">
+            <div class="section-label section-label--light">
+              <span class="label-dot" aria-hidden="true"></span>
+              <span>Technical skills</span>
+              <span class="label-line" aria-hidden="true"></span>
+            </div>
+            <h2 class="skills-title serif">
+              The stack, <em class="deep-blue-italic">in your hands</em>
+            </h2>
+          </div>
+
+          <div class="skills-meta">
+            <div class="skills-legend" aria-label="Skill group colour legend">
+              <span class="legend-item mono"><span class="legend-swatch legend-swatch--black"></span>AI &amp; CV</span>
+              <span class="legend-item mono"><span class="legend-swatch legend-swatch--blue"></span>UI/UX &amp; Frontend</span>
+              <span class="legend-item mono"><span class="legend-swatch legend-swatch--lime"></span>Core &amp; Data</span>
+            </div>
+            <p class="skills-hint mono">Push them around, or pick one up</p>
+          </div>
+        </div>
+
+        <div class="skills-arena" id="skills-arena">
+          <canvas id="skills-canvas" aria-label="Interactive physics cluster of technical skills"></canvas>
+          <ul class="visually-hidden" id="skills-a11y-list"></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. JOURNEY (blazer blue, pinned) -->
+    <section id="journey" class="section section--journey" data-bg-theme="blue">
+      <div class="curve-cap curve-cap--blue" aria-hidden="true">
+        <svg viewBox="0 0 1440 240" preserveAspectRatio="none">
+          <path d="M0,240 Q720,0 1440,240 L1440,240 L0,240 Z" />
+        </svg>
+      </div>
+
+      <div class="journey-pin">
+        <div class="journey-top">
+          <div class="section-label section-label--on-blue">
+            <span class="label-dot" aria-hidden="true"></span>
+            <span>Timeline &amp; Education</span>
+            <span class="label-line" aria-hidden="true"></span>
+          </div>
+          <h2 class="journey-title serif">
+            Education <em class="white-italic">and experience</em>
+          </h2>
+        </div>
+
+        <div class="journey-stage">
+          <div class="dial-wrap" id="dial-wrap">
+            <svg class="dial-svg" id="dial-svg" viewBox="0 0 440 440" aria-hidden="true">
+              <circle class="dial-track" cx="220" cy="220" r="168" />
+              <circle class="dial-arc" id="dial-arc" cx="220" cy="220" r="168" transform="rotate(-90 220 220)" />
+              <g id="dial-ticks"></g>
+              <g id="dial-labels"></g>
+              <g id="dial-hand" class="dial-hand" transform="rotate(-150 220 220)">
+                <line x1="220" y1="126" x2="220" y2="66" />
+                <circle cx="220" cy="66" r="5.5" />
+                <circle cx="220" cy="126" r="3" />
+              </g>
+            </svg>
+            <div class="dial-year serif" id="dial-year">2021</div>
+          </div>
+
+          <div class="journey-milestone" id="journey-milestone">
+            <p class="milestone-period mono" id="milestone-period"></p>
+            <h3 class="milestone-title serif" id="milestone-title"></h3>
+            <p class="milestone-place" id="milestone-place"></p>
+            <p class="milestone-line" id="milestone-line"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. RECOGNITION (black, pinned) -->
+    <section id="recognition" class="section section--recognition" data-bg-theme="dark">
+      <div class="curve-cap curve-cap--black" aria-hidden="true">
+        <svg viewBox="0 0 1440 240" preserveAspectRatio="none">
+          <path d="M0,240 Q720,0 1440,240 L1440,240 L0,240 Z" />
+        </svg>
+      </div>
+
+      <div class="recognition-pin">
+        <div class="recognition-top">
+          <div class="section-label">
+            <span class="label-dot" aria-hidden="true"></span>
+            <span>Proof &amp; Credentials</span>
+            <span class="label-line" aria-hidden="true"></span>
+          </div>
+          <h2 class="recognition-title serif">The numbers, and the paper</h2>
+        </div>
+
+        <div class="recognition-grid">
+          <div class="recognition-left">
+            <div class="rec-counter-row">
+              <span class="mono" id="rec-count-label">01 / 06 &middot; Achievements</span>
+            </div>
+            <div class="rec-progress-track">
+              <div class="rec-progress-fill" id="rec-progress-fill"></div>
+            </div>
+            <div class="rec-metric-slot" id="rec-metric-slot">
+              <div class="rec-big-num serif gradient-text" id="rec-big-num">~95%</div>
+              <p class="rec-caption serif" id="rec-caption">FitLens Measurement Agreement</p>
+              <p class="rec-sub mono" id="rec-sub">WITHIN &plusmn;2&ndash;3 CM ACROSS ~200 TEST IMAGES &middot; SEP 2025&ndash;PRESENT</p>
+            </div>
+          </div>
+
+          <div class="recognition-right">
+            <div class="register-head">
+              <span class="mono">Credentials &amp; Authored Reports</span>
+              <span class="mono register-count" id="register-count">1 / 8</span>
+            </div>
+            <ul class="register-list" id="register-list"></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. CONTACT (black) -->
+    <section id="contact" class="section section--contact" data-bg-theme="dark">
+      <div class="curve-cap curve-cap--black" aria-hidden="true">
+        <svg viewBox="0 0 1440 240" preserveAspectRatio="none">
+          <path d="M0,240 Q720,0 1440,240 L1440,240 L0,240 Z" />
+        </svg>
+      </div>
+
+      <div class="contact-wrap">
+        <div class="section-label section-label--centered">
+          <span class="label-dot" aria-hidden="true"></span>
+          <span>Contact</span>
+          <span class="label-line" aria-hidden="true"></span>
+        </div>
+
+        <h2 class="contact-heading serif">
+          Have an idea? <em class="blue-italic">Let's build it calmly.</em>
+        </h2>
+
+        <button type="button" class="email-pill" id="copy-email-btn" aria-label="Copy email address sinchanas4u@gmail.com to clipboard">
+          <span>sinchanas4u@gmail.com</span>
+          <span class="email-pill__tag mono">Copy</span>
+        </button>
+
+        <nav class="contact-links mono" aria-label="External profiles and resume">
+          <a href="https://github.com/sinchanas4u-a11y" target="_blank" rel="noopener">GitHub &#8599;</a>
+          <a href="https://linkedin.com/in/sinchana-s-reva" target="_blank" rel="noopener">LinkedIn &#8599;</a>
+          <a href="./resume.html" target="_blank" rel="noopener">Resume &#8599;</a>
+        </nav>
+
+        <p class="contact-signature script" aria-hidden="true">Sinchana S</p>
+      </div>
+
+      <footer class="site-footer mono">
+        <span>&copy; <span id="footer-year">2026</span> Sinchana S</span>
+        <span id="bengaluru-clock">Bengaluru IST &middot; --:--:--</span>
+        <button type="button" class="back-to-top mono" id="back-to-top-btn">Back to top &#8593;</button>
+      </footer>
+    </section>
+  </main>
+
+  <!-- Native Lightbox Dialog -->
+  <dialog id="video-lightbox" closedby="any" aria-labelledby="lightbox-title" class="video-lightbox">
+    <div class="lightbox-card">
+      <div class="lightbox-bar">
+        <div>
+          <p class="mono lightbox-kind" id="lightbox-kind"></p>
+          <h1 class="serif lightbox-title" id="lightbox-title">Selected Work</h1>
+        </div>
+        <form method="dialog">
+          <button type="submit" class="lightbox-close mono" autofocus>Close &times;</button>
+        </form>
+      </div>
+      <video id="lightbox-video" controls playsinline muted loop width="1280" height="720"></video>
+      <p class="lightbox-line" id="lightbox-line"></p>
+    </div>
+  </dialog>
+
+  <div class="toast mono" id="copy-toast" role="status" aria-live="polite" hidden>
+    Copied sinchanas4u@gmail.com to clipboard
+  </div>
+</body>
+</html>
